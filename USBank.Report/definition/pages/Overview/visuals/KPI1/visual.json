@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "KPI1",
+  "position": {
+    "x": 273,
+    "y": 171,
+    "width": 236,
+    "height": 99,
+    "z": 1005,
+    "tabOrder": 1005
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Banking"
+                    }
+                  },
+                  "Property": "Institutions"
+                }
+              },
+              "queryRef": "Banking.Institutions",
+              "nativeQueryRef": "Institutions"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

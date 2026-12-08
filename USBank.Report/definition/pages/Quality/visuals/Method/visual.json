@@ -1,0 +1,73 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "Method",
+  "position": {
+    "x": 24,
+    "y": 285,
+    "width": 1232,
+    "height": 200,
+    "z": 1000,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "A filing is one FDIC certificate in one reporting quarter.",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "color": "#123A42",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "SQLite checks certificate numbers, reporting dates, institution names and integer balances.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#41636B",
+                      "fontWeight": "normal"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "For duplicate certificate-quarter keys, the first valid record is retained.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#41636B",
+                      "fontWeight": "normal"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "State totals group institutions by their headquarters. Balance-sheet values are quarter-end snapshots.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#41636B",
+                      "fontWeight": "normal"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

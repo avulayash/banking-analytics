@@ -1,0 +1,49 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "Header",
+  "position": {
+    "x": 24,
+    "y": 12,
+    "width": 1232,
+    "height": 68,
+    "z": 1000,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "US Banking Analytics",
+                    "textStyle": {
+                      "fontSize": "26pt",
+                      "color": "#123A42",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "FDIC BankFind Suite \u00b7 2020 Q1 to 2025 Q4 \u00b7 USD billions",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#41636B",
+                      "fontWeight": "normal"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

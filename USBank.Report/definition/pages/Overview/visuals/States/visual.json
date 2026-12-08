@@ -1,0 +1,132 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "States",
+  "position": {
+    "x": 777,
+    "y": 287,
+    "width": 479,
+    "height": 405,
+    "z": 1010,
+    "tabOrder": 1010
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Banking"
+                    }
+                  },
+                  "Property": "State"
+                }
+              },
+              "queryRef": "Banking.State",
+              "nativeQueryRef": "State"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Banking"
+                    }
+                  },
+                  "Property": "Institutions"
+                }
+              },
+              "queryRef": "Banking.Institutions",
+              "nativeQueryRef": "Institutions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Banking"
+                    }
+                  },
+                  "Property": "Assets USD Billions"
+                }
+              },
+              "queryRef": "Banking.Assets USD Billions",
+              "nativeQueryRef": "Assets USD Billions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Banking"
+                    }
+                  },
+                  "Property": "Deposits USD Billions"
+                }
+              },
+              "queryRef": "Banking.Deposits USD Billions",
+              "nativeQueryRef": "Deposits USD Billions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Banking"
+                    }
+                  },
+                  "Property": "Deposits to Assets"
+                }
+              },
+              "queryRef": "Banking.Deposits to Assets",
+              "nativeQueryRef": "Deposits to Assets"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Banking"
+                  }
+                },
+                "Property": "Assets USD Billions"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Headquarters state \u00b7 latest selected quarter'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
